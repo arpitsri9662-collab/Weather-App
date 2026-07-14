@@ -1,0 +1,222 @@
+/* ============================= */
+/* Search Section */
+/* ============================= */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 40px 0;
+    padding: 20px;
+}
+
+/* ============================= */
+/* Search Form */
+/* ============================= */
+
+.search-box form {
+    width: 100%;
+    max-width: 520px;
+    padding: 35px;
+    border-radius: 22px;
+
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(96, 165, 250, 0.25);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.45),
+        0 0 30px rgba(59, 130, 246, 0.18);
+
+    transition: all 0.35s ease;
+}
+
+.search-box form:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.5),
+        0 0 35px rgba(34, 211, 238, 0.3);
+}
+
+/* ============================= */
+/* Material UI TextField */
+/* ============================= */
+
+.MuiTextField-root {
+    width: 100%;
+}
+
+.MuiOutlinedInput-root {
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 15px !important;
+    transition: all 0.3s ease;
+}
+
+.MuiOutlinedInput-input {
+    padding: 16px !important;
+    font-size: 16px !important;
+    color: #1e293b;
+}
+
+/* Label */
+
+.MuiInputLabel-root {
+    color: #64748b !important;
+    font-weight: 500 !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+    color: #2563eb !important;
+}
+
+/* Keeps label visible when focused */
+
+.MuiInputLabel-shrink {
+    background: white;
+    padding: 0 6px;
+    border-radius: 4px;
+}
+
+/* Border */
+
+.MuiOutlinedInput-notchedOutline {
+    border: 2px solid #d1d5db !important;
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: #3b82f6 !important;
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #2563eb !important;
+
+    box-shadow:
+        0 0 0 4px rgba(59, 130, 246, 0.15),
+        0 0 18px rgba(34, 211, 238, 0.35);
+}
+
+/* ============================= */
+/* Search Button */
+/* ============================= */
+
+.MuiButton-containedSuccess {
+
+    width: 100%;
+    margin-top: 22px !important;
+
+    padding: 15px !important;
+
+    border-radius: 15px !important;
+
+    font-size: 17px !important;
+    font-weight: 600 !important;
+
+    letter-spacing: .5px;
+
+    text-transform: none !important;
+
+    color: white !important;
+
+    background: linear-gradient(
+        135deg,
+        #3b82f6,
+        #2563eb,
+        #06b6d4
+    ) !important;
+
+    box-shadow:
+        0 10px 25px rgba(37, 99, 235, 0.35);
+
+    transition: all .35s ease !important;
+}
+
+.MuiButton-containedSuccess:hover {
+
+    background: linear-gradient(
+        135deg,
+        #60a5fa,
+        #3b82f6,
+        #22d3ee
+    ) !important;
+
+    transform: translateY(-4px) scale(1.02);
+
+    box-shadow:
+        0 18px 35px rgba(59, 130, 246, 0.45);
+}
+
+.MuiButton-containedSuccess:active {
+    transform: scale(.98);
+}
+
+/* ============================= */
+/* Error Message */
+/* ============================= */
+
+.search-box p {
+
+    margin-top: 18px;
+
+    color: #fecaca;
+
+    background: rgba(220, 38, 38, 0.18);
+
+    border: 1px solid rgba(248, 113, 113, 0.35);
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    font-size: 0.95rem;
+
+    font-weight: 600;
+}
+
+/* ============================= */
+/* Responsive */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .search-box {
+        padding: 15px;
+    }
+
+    .search-box form {
+        padding: 25px;
+    }
+
+    .MuiOutlinedInput-input {
+        font-size: 15px !important;
+    }
+
+    .MuiButton-containedSuccess {
+        font-size: 16px !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .search-box {
+        margin: 25px 0;
+        padding: 10px;
+    }
+
+    .search-box form {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .MuiOutlinedInput-input {
+        padding: 14px !important;
+        font-size: 15px !important;
+    }
+
+    .MuiButton-containedSuccess {
+        padding: 13px !important;
+        font-size: 15px !important;
+    }
+}

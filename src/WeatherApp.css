@@ -1,0 +1,55 @@
+/* Main App */
+.weather-app {
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* App Heading */
+.weather-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Optional Subtitle */
+.weather-subtitle {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1rem;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .weather-title {
+        font-size: 2.3rem;
+    }
+
+    .weather-subtitle {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .weather-app {
+        padding: 25px 15px;
+    }
+
+    .weather-title {
+        font-size: 1.9rem;
+    }
+
+    .weather-subtitle {
+        font-size: 0.9rem;
+    }
+}
