@@ -2,6 +2,12 @@
 
 A modern and responsive weather application built using **React.js**, **Vite**, and **Material UI**. The app provides real-time weather information for any city using the **OpenWeather API** with a clean glassmorphism UI.
 
+---
+
+
+## 🚀 Live Demo
+
+🔗 **Website:** https://weather-app-henna-nine-26.vercel.app
 
 ---
 
